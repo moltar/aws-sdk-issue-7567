@@ -1,0 +1,20 @@
+{
+  "clean": true,
+  "sourcemap": true,
+  "watch": false,
+  "silent": true,
+  "entry": [
+    "src/index.ts"
+  ],
+  "dts": {
+    "resolve": true
+  },
+  "tsconfig": "tsconfig.build.json",
+  "outDir": "lib",
+  "format": [
+    "cjs",
+    "esm"
+  ],
+  "shims": true,
+  "target": "node22.16.0"
+}
